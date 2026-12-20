@@ -1,7 +1,7 @@
 local options = {
 	context = "buffers",
 	trusted_tools = true,
-	model = "gpt-5.6-terra",
+	model = "gpt-6.1-terra",
 	window = {
 		layout = "vertical",
 		relative = "cursor",

@@ -56,9 +56,6 @@ in
       ddir = "cd $HOME/downloads";
       nrs = "sudo nixos-rebuild switch";
       xcopy = "${pkgs.xclip}/bin/xclip -r -selection clipboard";
-      setmon = "${pkgs.xrandr}/bin/xrandr --output HDMI-1 --primary --auto --right-of eDP-1 --output eDP-1 --off";
-      resetmon = "${pkgs.xrandr}/bin/xrandr --auto";
-      antikles_vnc = "${pkgs.tigervnc}/bin/vncviewer localhost::5901 &; disown; exit";
       telekrates_vnc = "${pkgs.tigervnc}/bin/vncviewer dreambot::5903 &; disown; exit";
     };
 

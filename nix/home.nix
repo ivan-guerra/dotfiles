@@ -24,7 +24,6 @@
     file
     font-awesome
     gnumake
-    hugo
     imagemagick
     jdk11
     maim
@@ -33,9 +32,7 @@
     nerd-fonts.symbols-only
     ninja
     nodejs_24
-    pamixer
     pass
-    pavucontrol
     python312
     qemu_kvm
     qemu-utils
@@ -45,7 +42,6 @@
     tree
     unzip
     uv
-    xwininfo
   ];
 
   fonts.fontconfig.enable = true;

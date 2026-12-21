@@ -1,5 +1,6 @@
 local options = {
 	context = "buffers",
+	tools = "copilot",
 	trusted_tools = true,
 	model = "gpt-6.1-terra",
 	window = {

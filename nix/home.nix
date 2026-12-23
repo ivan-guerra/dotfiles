@@ -23,6 +23,7 @@
     ffmpeg
     file
     font-awesome
+    fzf
     gnumake
     imagemagick
     jdk11

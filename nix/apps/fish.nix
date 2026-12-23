@@ -35,6 +35,7 @@ in
     interactiveShellInit = ''
       # Disable greeting
       set fish_greeting
+      fzf_configure_bindings --directory=\co
     '';
     
     loginShellInit = ''

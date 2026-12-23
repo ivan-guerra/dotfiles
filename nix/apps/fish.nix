@@ -18,6 +18,10 @@ in
         src = pkgs.fishPlugins.autopair.src;
       }
       {
+        name = "fzf-fish";
+        src = pkgs.fishPlugins.fzf-fish.src;
+      }
+      {
         name = "fisher";
         src = pkgs.fetchFromGitHub {
           owner = "jorgebucaran";

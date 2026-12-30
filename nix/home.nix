@@ -55,6 +55,7 @@
     ./apps/i3.nix
     ./apps/i3status-rust.nix
     ./apps/neovim.nix
+    ./apps/nix-your-shell.nix
     ./apps/ssh.nix
     ./apps/tmux.nix
     ./apps/wallpapers.nix
